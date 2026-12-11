@@ -1,0 +1,6 @@
+{
+  "name": "SWARM-TO-LEVIATHAN",
+  "description": "Endless 2D faceless creature growth and action game with 1000+ levels and 60 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
